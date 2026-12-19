@@ -1,3 +1,8 @@
+Hello there!
+
+Somehow, I was lucky enough to find the very first pieces of code I have written in my life.
+Its just humble beginnings.
+
 <HTML>
 <HEAD>
 <TITLE>Corona Virus</TITLE>
